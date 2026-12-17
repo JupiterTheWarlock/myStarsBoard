@@ -117,7 +117,10 @@ jobs:
           branch: ${{ github.ref }}
 
       # 9. 部署 WebUI 到 GitHub Pages
+      # 本实例（stars.jupiterthewarlock.com）由 Vercel 从 main 分支构建，不使用 gh-pages；
+      # 从模板创建的仓库仍默认部署到 GitHub Pages。
       - name: Deploy to GitHub Pages
+        if: github.repository != 'JupiterTheWarlock/myStarsBoard'
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
