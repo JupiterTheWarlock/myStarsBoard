@@ -8,7 +8,7 @@ This repo automatically fetches my GitHub starred repositories, tags them with A
 
 **Live site:** [stars.jupiterthewarlock.com](https://stars.jupiterthewarlock.com/)
 
-![StarsBoard Screenshot](webui/public/social/stars.png)
+![StarsBoard Screenshot](webui/public/social/stars.jpg)
 
 **Deployment:** Vercel builds `webui/dist` from `main` (see `vercel.json`). The daily workflow only commits refreshed data; its GitHub Pages step is skipped for this repo and stays enabled for repos created from the template.
 
